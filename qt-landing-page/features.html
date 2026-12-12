@@ -4,23 +4,25 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>POS, Inventory &amp; Accounting Features | QuickTijarat</title>
-    <meta name="description" content="Explore QuickTijarat features for POS, inventory, accounting, invoicing, financial reports and business management. Available online and offline in Pakistan.">
+    <title>Software Features | QuickTijarat</title>
+    <meta name="description" content="See how QuickTijarat handles counter sales, invoices, stock levels, customer balances and profit reports. Compare online and offline options for your business.">
     <meta name="author" content="QuickTijarat">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://quicktijarat.com/features.html">
     <link rel="icon" type="image/jpeg" href="images/favicon.jpg">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="QuickTijarat">
-    <meta property="og:title" content="POS, Inventory &amp; Accounting Features | QuickTijarat">
-    <meta property="og:description" content="Explore QuickTijarat features for POS, inventory, accounting, invoicing, financial reports and business management. Available online and offline in Pakistan.">
+    <meta property="og:title" content="Software Features | QuickTijarat">
+    <meta property="og:description" content="See how QuickTijarat handles counter sales, invoices, stock levels, customer balances and profit reports. Compare online and offline options for your business.">
     <meta property="og:url" content="https://quicktijarat.com/features.html">
     <meta property="og:locale" content="en_PK">
     <meta property="og:image" content="https://quicktijarat.com/images/qt-dashboard.png">
+    <meta property="og:image:width" content="1580">
+    <meta property="og:image:height" content="769">
     <meta property="og:image:alt" content="QuickTijarat business management dashboard">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="POS, Inventory &amp; Accounting Features | QuickTijarat">
-    <meta name="twitter:description" content="Explore QuickTijarat features for POS, inventory, accounting, invoicing, financial reports and business management. Available online and offline in Pakistan.">
+    <meta name="twitter:title" content="Software Features | QuickTijarat">
+    <meta name="twitter:description" content="See how QuickTijarat handles counter sales, invoices, stock levels, customer balances and profit reports. Compare online and offline options for your business.">
     <meta name="twitter:image" content="https://quicktijarat.com/images/qt-dashboard.png">
     <meta name="twitter:image:alt" content="QuickTijarat business management dashboard">
     <link href="css/plugins.css" rel="stylesheet">
@@ -57,17 +59,26 @@
       "@type": "WebPage",
       "@id": "https://quicktijarat.com/features.html#webpage",
       "url": "https://quicktijarat.com/features.html",
-      "name": "POS, Inventory & Accounting Features | QuickTijarat",
-      "description": "Explore QuickTijarat features for POS, inventory, accounting, invoicing, financial reports and business management. Available online and offline in Pakistan.",
+      "name": "Software Features | QuickTijarat",
+      "description": "See how QuickTijarat handles counter sales, invoices, stock levels, customer balances and profit reports. Compare online and offline options for your business.",
       "isPartOf": {
         "@id": "https://quicktijarat.com/#website"
       },
+      "breadcrumb": {"@id": "https://quicktijarat.com/features.html#breadcrumb"},
+      "inLanguage": "en-PK",
       "about": {
-        "@id": "https://quicktijarat.com/#organization"
+        "@id": "https://quicktijarat.com/#software",
+        "@type": "SoftwareApplication",
+        "name": "QuickTijarat",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://quicktijarat.com/",
+        "publisher": {"@id": "https://quicktijarat.com/#organization"}
       }
     },
     {
       "@type": "BreadcrumbList",
+      "@id": "https://quicktijarat.com/features.html#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -97,7 +108,7 @@
                 <div class="container">
                     <!--Logo-->
                     <!-- <div id="logo"> <a href="/"><span class="logo-default">QuickTijarat</span></a> </div> -->
-                    <div id="logo"><a href="/" aria-label="QuickTijarat home"><img style="width: 180px;" src="images/Logo.jpg" alt="QuickTijarat"/></a></div>
+                    <div id="logo"><a href="/" aria-label="QuickTijarat home"><img style="width: 180px; height: auto;" width="1280" height="488" src="images/Logo.jpg" alt="QuickTijarat"/></a></div>
                     <!--End: Logo-->
 
                     <!--Navigation Resposnive Trigger-->
@@ -134,7 +145,7 @@
         <section id="background-img">
             <div class="container" style="text-align: center; color: white;">
                 <div class="page-title">
-                    <h1 style="color: white;">POS, Inventory and Accounting Features</h1>
+                    <h1 style="color: white;">QuickTijarat Software Features</h1>
                 </div>
                 <div class="breadcrumb">
                     <ul>
@@ -150,65 +161,66 @@
         <section>
             <div class="container">
                 <div class="heading-text heading-section text-center">
-                    <h2>What we do</h2>
-                    <p class="color-black">Cloud-powered POS, inventory, and accounting with real-time stock, automated finances, and dependable support for growing businesses.</p>
+                    <h2>From checkout to financial reports</h2>
+                    <p class="color-black">Use QuickTijarat at the point of sale (POS) to create invoices, then check stock levels and customer balances in your inventory and accounting records.</p>
                 </div>
                 <div class="row">
                     <div class="col-lg-4">
                         <div class="icon-box effect medium border center">
                             <div class="icon">
-                                <a href="#"><i class="fa fa-boxes"></i></a>
+                                <i aria-hidden="true" class="fa fa-boxes"></i>
                             </div>
-                            <h3>Inventory</h3>
-                            <p class="color-black">Efficiently track, manage, and organize your products in real time for smooth operations and accurate stock control.</p>
+                            <h3 id="stock">Inventory tracking</h3>
+                            <p class="color-black">Check current quantities by product before accepting an order. Review stock levels to decide which items to reorder.</p>
                         </div>
                     </div>
                     <div class="col-lg-4">
                         <div class="icon-box effect medium border center">
                             <div class="icon">
-                                <a href="#"><i class="fa fa-calculator"></i></a>
+                                <i aria-hidden="true" class="fa fa-calculator"></i>
                             </div>
-                            <h3>Accounts</h3>
-                            <p class="color-black">Handle billing, invoices, and financial records with ease using automated, reliable accounting tools.</p>
+                            <h3 id="billing">POS billing and invoices</h3>
+                            <p class="color-black">Record counter sales, create invoices and check customer balances when a buyer asks how much they owe.</p>
                         </div>
                     </div>
                     <div class="col-lg-4">
                         <div class="icon-box effect medium border center">
                             <div class="icon">
-                                <a href="#"><i class="fa fa-coins"></i></a>
+                                <i aria-hidden="true" class="fa fa-coins"></i>
                             </div>
-                            <h3>Finance</h3>
-                            <p class="color-black">Gain clear insights into expenses, profits, and budgets through smart financial reporting and analytics.</p>
+                            <h3 id="reports">Financial reports</h3>
+                            <p class="color-black">Review sales, expenses and profit together to see how much your business earned after costs.</p>
                         </div>
                     </div>
                     <div class="col-lg-4">
                         <div class="icon-box effect medium border center">
                             <div class="icon">
-                                <a href="#"><i class="fas fa-user-shield"></i></a>
+                                <i aria-hidden="true" class="fas fa-user-shield"></i>
                             </div>
-                            <h3>Security</h3>
-                            <p class="color-black">Protect your data with advanced encryption, secure access controls, and continuous monitoring.</p>
+                            <h3 id="access">User access</h3>
+                            <p class="color-black">Use access controls to decide which staff members can view business records and work with company data.</p>
                         </div>
                     </div>
                     <div class="col-lg-4">
                         <div class="icon-box effect medium border center">
                             <div class="icon">
-                                <a href="#"><i class="fas fa-cloud-upload-alt"></i></a>
+                                <i aria-hidden="true" class="fas fa-cloud-upload-alt"></i>
                             </div>
-                            <h3>Cloud Server</h3>
-                            <p class="color-black">Enjoy fast, scalable, and accessible storage with our reliable cloud server—anytime, anywhere.</p>
+                            <h3 id="modes">Online and offline use</h3>
+                            <p class="color-black">Use the cloud version to check reports away from your shop. Ask about offline setup if your internet connection is unreliable.</p>
                         </div>
                     </div>
                     <div class="col-lg-4">
                         <div class="icon-box effect medium border center">
                             <div class="icon">
-                                <a href="#"><i class="fas fa-headset"></i></a>
+                                <i aria-hidden="true" class="fas fa-headset"></i>
                             </div>
-                            <h3>Customer Support</h3>
-                            <p class="color-black">Our support team is here to assist with questions, troubleshoot issues, and improve your overall experience.</p>
+                            <h3 id="support">Setup and support</h3>
+                            <p class="color-black">Tell our team how you sell and track products. We can walk you through a demo, company setup and account activation.</p>
                         </div>
                     </div>
                 </div>
+                <p class="text-center"><a href="youtube-ad.html">Book a QuickTijarat demo for your business</a></p>
             </div>
         </section>
         <!-- Footer -->
