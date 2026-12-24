@@ -1,11 +1,11 @@
 # SEO deployment and indexing
 
-Deploy the contents of this directory to the public root of `https://quicktijarat.com/`, including `robots.txt` and `sitemap.xml`. The public pages are the homepage, Features, and Book a Demo (`youtube-ad.html`). Authenticated application screens on `app.quicktijarat.com` are outside this sitemap.
+Deploy the contents of this directory to the public root of `https://quicktijarat.com/`, including `robots.txt` and `sitemap.xml`. The public pages are the homepage, Features, Offline POS (`offline-pos-software.html`), and Book a Demo (`youtube-ad.html`). Authenticated application screens on `app.quicktijarat.com` are outside this sitemap.
 
 ## Verify production
 
 - `/robots.txt` must return HTTP 200 with plain text and the sitemap URL.
-- `/sitemap.xml` must return HTTP 200 with XML and the three public URLs.
+- `/sitemap.xml` must return HTTP 200 with XML and the four public URLs.
 - Neither crawl file should redirect to `/` or return homepage HTML. During the November 4, 2026 audit, both redirected to the homepage. Check hosting redirect/fallback rules if this continues after upload; real static files must be served before fallback rules.
 - Each sitemap URL must return HTTP 200, allow indexing, and retain its canonical and social metadata in the HTML response.
 - Confirm `/images/qt-dashboard.png` is publicly accessible, including to link-preview crawlers.
@@ -16,10 +16,16 @@ Deploy the contents of this directory to the public root of `https://quicktijara
 
 1. Open the verified `quicktijarat.com` property, or verify a Domain property through its DNS TXT record if needed.
 2. Submit `https://quicktijarat.com/sitemap.xml` in Sitemaps.
-3. Inspect `/`, `/features.html`, and `/youtube-ad.html`. Run Test Live URL, check indexing eligibility and the selected canonical, then request indexing after deployment.
+3. Inspect `/`, `/features.html`, `/offline-pos-software.html`, and `/youtube-ad.html`. Run Test Live URL, check indexing eligibility and the selected canonical, then request indexing after deployment.
 4. Review Page indexing for excluded pages and inspect the specific reason before making further changes. Use Performance to track page impressions and queries.
 
 These repository changes do not submit anything to Search Console. A sitemap and indexing requests help discovery but do not guarantee indexing, ranking, or a particular date. Google chooses sitelinks automatically; clear titles, headings, and navigation help it understand page relationships.
+
+## Offline POS page
+
+- New app version: replace `downloads/QuickTijarat-POS-Setup.exe` (keep the name) and change `softwareVersion` in the page.
+- Demo video: put the YouTube video id in `VIDEO` at the end of the page. The video section is hidden until then.
+- Prices are in the table, the first section, the descriptions and the `offers` of the structured data. Search the page for `15,000` and `15000`.
 
 ## Slack previews
 
