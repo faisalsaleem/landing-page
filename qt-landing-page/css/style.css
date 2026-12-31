@@ -137,6 +137,23 @@ section.dark,
   color: black !important;
 }
 
+/* Header logo. The size is here because functions.js removes the style attribute of .logo-default */
+#header .header-inner #logo a > img.logo-default {
+  width: 180px;
+  height: auto;
+  margin-top: 6px;
+}
+/* Small laptops: the logo and the menu must fit on one line */
+@media (min-width: 1025px) and (max-width: 1199px) {
+  #header .header-inner #logo a > img.logo-default {
+    width: 150px;
+    margin-top: 11px;
+  }
+  #header #mainMenu nav > ul > li:first-child > span:first-child {
+    display: none;
+  }
+}
+
  /* ----------------------------------------------------------------------
     Page title
 -------------------------------------------------------------------------*/
